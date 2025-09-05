@@ -1,0 +1,5 @@
+.env
+agent.py
+documents/
+venv/
+document_extract.py

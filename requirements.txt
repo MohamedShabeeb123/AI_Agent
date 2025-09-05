@@ -1,0 +1,6 @@
+google-cloud-aiplatform
+google-cloud-documentai
+python-dotenv
+streamlit
+pypdf2
+google-adk
